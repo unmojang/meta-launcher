@@ -13,12 +13,12 @@
         },
         {
             "name": "LiteLoader",
-            "sha256": "c9c2f1c70ad3744f667fdf0c75cebc627b08b1258fd1d4c66d24877a43646307",
+            "sha256": "a3a423b3e1931aaaf625be9ad478ace49d5f1a4a8ff6214bc35a8fbfd490ba57",
             "uid": "com.mumfrey.liteloader"
         },
         {
             "name": "authlib-injector",
-            "sha256": "32b4e79691946af4ae4849f0da84b08706113b8795b5f8674afcca46da4155bf",
+            "sha256": "34f684932d6b2f67425bcaab6d9c7a4b2895da9d5644f1c43f7de95e72114c43",
             "uid": "moe.yushi.authlibinjector"
         },
         {
@@ -33,12 +33,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "ee4dd21f88f451aafa334e4e1b4f42bb26ae8b2e96042d360d40b53a2267505d",
+            "sha256": "96224ff58641ecaa36c271b9a9261f2239caaaecddc43f47cacb7d8b51e83cc6",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "734ba797f31c6cc0154d066d91fe4057b4d6188c57e60d5311b1b9aa0b994709",
+            "sha256": "1855f8883e75187391eeb271e5d0d75525c8c3beaf6d0eae4a49c1fb46d414e9",
             "uid": "net.minecraft"
         },
         {
@@ -58,12 +58,12 @@
         },
         {
             "name": "LWJGL 2",
-            "sha256": "331ad14af8d43ae5e494b8916f834e586a0f592d7b2936a0fac8185593365ff4",
+            "sha256": "8fe1451655a76be2e184cd2ccfc2037eb8118908ea34bff9540b7f8c2860f80a",
             "uid": "org.lwjgl"
         },
         {
             "name": "LWJGL 3",
-            "sha256": "e9dec82038030d31ed92c81d14b83382a7380c90472d9d087ef547a1824505e7",
+            "sha256": "9ad07e198cbb13b78a15c42f00fc8252af744550e0d1af78437bd1506ef06044",
             "uid": "org.lwjgl3"
         },
         {
