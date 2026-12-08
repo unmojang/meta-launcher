@@ -10,8 +10,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2026-12-03T12:29:10+00:00",
-            "sha256": "a42b1ced8c134af72a9142616c7ab94df29e6df4887380a3ab6658907eeee5fc",
+            "releaseTime": "2026-12-01T13:01:32+00:00",
+            "sha256": "5f96a8c3eae98f1f65279c7e4ad6d94e81dac6a5c87792f4e6d56b138d9599f2",
             "type": "release",
             "version": "3.4.3-mojang",
             "volatile": true
@@ -36,8 +36,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2026-07-21T11:45:42+00:00",
-            "sha256": "a513dcc2c37807137cf8411b2894cd7ca1d84d846e5cc8ae057493489865492b",
+            "releaseTime": "2026-08-12T09:39:37+00:00",
+            "sha256": "fc6dbce8f6e68f08f0348890bf71b596a5c12cf9005a8ee612d3aceac23d6090",
             "type": "release",
             "version": "3.4.2",
             "volatile": true
@@ -62,19 +62,6 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2025-12-16T12:42:29+00:00",
-            "sha256": "5d835e40c86d835bb515a142bb8c46e8b8884fb0bae3fae6f5648645ac63df26",
-            "type": "release",
-            "version": "3.3.3",
-            "volatile": true
-        },
-        {
-            "conflicts": [
-                {
-                    "uid": "org.lwjgl"
-                }
-            ],
-            "recommended": false,
             "releaseTime": "2025-10-21T11:38:51+00:00",
             "sha256": "5577a98a1d292f46256feacfa0c6b5e39569d47f7da2453ee0e86032cc8ad9c4",
             "type": "release",
@@ -88,8 +75,21 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2024-03-14T14:21:33+00:00",
-            "sha256": "dcaf9c5be1c11ec5a0a5617cf263827e491a192ad6d31364b0d945884c420f7c",
+            "releaseTime": "2025-09-02T15:47:32+00:00",
+            "sha256": "c514df6a94c5ca9a12a63243f9ca29c2e10325f7f0fd4e21b2de71fbb8da0a97",
+            "type": "release",
+            "version": "3.3.3",
+            "volatile": true
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "org.lwjgl"
+                }
+            ],
+            "recommended": false,
+            "releaseTime": "2024-04-01T11:07:19+00:00",
+            "sha256": "24af4f39a21b2c9ff3e2ce136ca4f0a585b88cf0318b690469c917995cbc3e73",
             "type": "release",
             "version": "3.3.2",
             "volatile": true
@@ -101,8 +101,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2022-06-30T15:57:20+00:00",
-            "sha256": "f3f23fd600cc75b084804de01b2abea579963abec89977f07bf27a5e8818c2b2",
+            "releaseTime": "2023-03-14T12:56:18+00:00",
+            "sha256": "48a5107a113d85438ee9e7a69035aa077a5440e87f359cc935094cdc56015897",
             "type": "release",
             "version": "3.3.1",
             "volatile": true
@@ -114,8 +114,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2019-07-11T10:52:33+00:00",
-            "sha256": "2266ac5b6286d08b9a2d59859d2a57615cd2d279e20a75513b373528f9ebd920",
+            "releaseTime": "2019-06-07T09:11:29+00:00",
+            "sha256": "5c6ea35f061925af7ece55c506175ae5cd3678a73579a33cce10e7937e9a93e7",
             "type": "release",
             "version": "3.2.2",
             "volatile": true
@@ -127,8 +127,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2019-04-05T10:33:58+00:00",
-            "sha256": "c3cfa64f0ef2f3904c24af5616721821ece3c33c970cbedcfd6a2f6b8a8bf6c8",
+            "releaseTime": "2019-05-09T14:01:04+00:00",
+            "sha256": "b50da395399285d36759a2b91d979931ab4f95df0764ff8b3b97667615a921e2",
             "type": "release",
             "version": "3.2.1",
             "volatile": true
@@ -140,8 +140,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2018-08-15T14:28:56+00:00",
-            "sha256": "1be935d0667b69efa4fd5696e9a005563d6ecb2eba348b766b1a0281a49f8e5b",
+            "releaseTime": "2018-07-16T14:17:42+00:00",
+            "sha256": "853001b46c55908833119d2e980e47c57d42371ac23103565192b56d35ede5e8",
             "type": "release",
             "version": "3.1.6",
             "volatile": true
@@ -153,8 +153,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2018-04-11T14:54:22+00:00",
-            "sha256": "c7e5a7746a7504f5760a1c824822fe2dcd6083d6994c722cbef836bc8f4faa6a",
+            "releaseTime": "2018-06-21T12:57:11+00:00",
+            "sha256": "771121d4577c2b31f60a7cb947c93c1101504aaceca9cfa2e62f8969eecd39bd",
             "type": "release",
             "version": "3.1.2",
             "volatile": true
