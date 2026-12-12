@@ -48,12 +48,12 @@
         },
         {
             "name": "Forge",
-            "sha256": "2556546a6983d118269b296662c4b5807330c9d26f0ef4d3d989f3d174c06513",
+            "sha256": "512a7824e7dc068d3b6e789b4595617066be9cc07999c5f1334e4821aa4c148c",
             "uid": "net.minecraftforge"
         },
         {
             "name": "NeoForge",
-            "sha256": "dfc742e5333be9768a9d4b19d779b3a8581b19ca7a3b1fb0142bb54633d6b580",
+            "sha256": "b860e06376367c4cf7d5e8e2e10b7cc03cd2712578bf5a622fbe4765991bb00c",
             "uid": "net.neoforged"
         },
         {
@@ -73,7 +73,7 @@
         },
         {
             "name": "Loki",
-            "sha256": "0dde93a69bda4a5112ef7c5ef6d25921a8a6b58532cbcb4cc1de49b554905c1d",
+            "sha256": "0fd38a69da166928098613cd3a5143ea9efc9aed1568e744e27c2df1fb55e074",
             "uid": "org.unmojang.loki"
         }
     ]
