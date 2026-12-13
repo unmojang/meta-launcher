@@ -48,12 +48,12 @@
         },
         {
             "name": "Forge",
-            "sha256": "512a7824e7dc068d3b6e789b4595617066be9cc07999c5f1334e4821aa4c148c",
+            "sha256": "7a0f1be03840ba618dc07cf6aae77e6617b5fd8debdf5dff03b34fa5a5b84ff2",
             "uid": "net.minecraftforge"
         },
         {
             "name": "NeoForge",
-            "sha256": "63d7447e34671dbb21fff392041f1625a9a17655608242ab08055b0be96c25aa",
+            "sha256": "e7ef8667c1de419305a5fe368196482d357f3cd5f5205a674b512b9b0e91b2c7",
             "uid": "net.neoforged"
         },
         {
