@@ -13,12 +13,12 @@
         },
         {
             "name": "LiteLoader",
-            "sha256": "a3a423b3e1931aaaf625be9ad478ace49d5f1a4a8ff6214bc35a8fbfd490ba57",
+            "sha256": "c9c2f1c70ad3744f667fdf0c75cebc627b08b1258fd1d4c66d24877a43646307",
             "uid": "com.mumfrey.liteloader"
         },
         {
             "name": "authlib-injector",
-            "sha256": "34f684932d6b2f67425bcaab6d9c7a4b2895da9d5644f1c43f7de95e72114c43",
+            "sha256": "32b4e79691946af4ae4849f0da84b08706113b8795b5f8674afcca46da4155bf",
             "uid": "moe.yushi.authlibinjector"
         },
         {
@@ -33,12 +33,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "2fff2744ddac3cc2e06e6b03a2ad2224d31d3435410b09b1bc0380872d7cc9c9",
+            "sha256": "abfeb1fe0bc543e082eea38f6cb0a9ce12afc3b86d39d23577a79bebbdb6594e",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "db14b0b202bf06781d16ac23202c3a331846168ae4118b3c6108a22e031a32c4",
+            "sha256": "2c66616ab851121d14969a083f62d855ba214704fceeff44047f1cace98a06d9",
             "uid": "net.minecraft"
         },
         {
@@ -48,22 +48,22 @@
         },
         {
             "name": "Forge",
-            "sha256": "6bd8e8113ce2aa53d3e5c144b9a70dfad6030b3db511ccef514f0d785b764b84",
+            "sha256": "b775c6d7050d287cb9934eb512eee6757d98e7a7ea6260e3140072efd4fff7b4",
             "uid": "net.minecraftforge"
         },
         {
             "name": "NeoForge",
-            "sha256": "ed2ad084ded318b7e2dbac725509260c127ab22545950442deaf253a3eb0bb87",
+            "sha256": "2053a9c920082fed8c11461f2bcfcc15714fbef83ab31e978b742bf6c7f0415a",
             "uid": "net.neoforged"
         },
         {
             "name": "LWJGL 2",
-            "sha256": "8fe1451655a76be2e184cd2ccfc2037eb8118908ea34bff9540b7f8c2860f80a",
+            "sha256": "331ad14af8d43ae5e494b8916f834e586a0f592d7b2936a0fac8185593365ff4",
             "uid": "org.lwjgl"
         },
         {
             "name": "LWJGL 3",
-            "sha256": "9a52e491df7621070082f38d8e4e02ffcc0caee582fec6707488ca52ba7b47a6",
+            "sha256": "5b2eeecb85c9c006e4d869c9c524b69f644f431cd28f7da454445941f120981e",
             "uid": "org.lwjgl3"
         },
         {
