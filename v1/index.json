@@ -18,7 +18,7 @@
         },
         {
             "name": "authlib-injector",
-            "sha256": "32b4e79691946af4ae4849f0da84b08706113b8795b5f8674afcca46da4155bf",
+            "sha256": "351bcf596c93226105c0ea93470dcbc41512afaa761b98f1d958c3c72c1fe64f",
             "uid": "moe.yushi.authlibinjector"
         },
         {
@@ -33,12 +33,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "6502f4147f9c0a160a9c53b08087e0029b2563ef1513db2c8b53e7fb204a7f6b",
+            "sha256": "53e505d3b20be06b98ca717a0fba3f639a43b7c08586a6df2292b5e3529f3dd9",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "a9c4cf5a0582a021bec6921e1a2c14da6a1fd15e9c220af3e9dc3b8ee687a25f",
+            "sha256": "c74bdb07e5bb1aa4dde7b2fccbbdff6bfa55870577430328c712a5a6ce63fd3e",
             "uid": "net.minecraft"
         },
         {
@@ -58,12 +58,12 @@
         },
         {
             "name": "LWJGL 2",
-            "sha256": "331ad14af8d43ae5e494b8916f834e586a0f592d7b2936a0fac8185593365ff4",
+            "sha256": "0b1fc94af713ceb4864942512e6550ab45aaeb9def78a58de0fdeade3d1f1dd9",
             "uid": "org.lwjgl"
         },
         {
             "name": "LWJGL 3",
-            "sha256": "5b2eeecb85c9c006e4d869c9c524b69f644f431cd28f7da454445941f120981e",
+            "sha256": "c63561cf68f019a8189ad89b56939cd83a7838cb1120f54d1c7544abe3ff7eb2",
             "uid": "org.lwjgl3"
         },
         {
