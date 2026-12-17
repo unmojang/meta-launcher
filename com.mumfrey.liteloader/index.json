@@ -375,17 +375,17 @@
                     "uid": "org.quiltmc.quilt-loader"
                 }
             ],
-            "recommended": false,
+            "recommended": true,
             "releaseTime": "2014-07-14T20:23:26+00:00",
             "requires": [
                 {
-                    "equals": "1.7.10",
+                    "equals": "1.7.2",
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "a1a0cfcedaad5c347ff111bd3a680da47c3c244eeb4a4e642aaec6cc8decbb55",
+            "sha256": "a76017bef558e700c49c0b000111a871868abf5e56990dc52a6e4243172eba1b",
             "type": "release",
-            "version": "1.7.10_02"
+            "version": "1.7.2_05"
         },
         {
             "conflicts": [
@@ -399,17 +399,17 @@
                     "uid": "org.quiltmc.quilt-loader"
                 }
             ],
-            "recommended": true,
+            "recommended": false,
             "releaseTime": "2014-07-14T20:23:26+00:00",
             "requires": [
                 {
-                    "equals": "1.7.2",
+                    "equals": "1.7.10",
                     "uid": "net.minecraft"
                 }
             ],
-            "sha256": "a76017bef558e700c49c0b000111a871868abf5e56990dc52a6e4243172eba1b",
+            "sha256": "a1a0cfcedaad5c347ff111bd3a680da47c3c244eeb4a4e642aaec6cc8decbb55",
             "type": "release",
-            "version": "1.7.2_05"
+            "version": "1.7.10_02"
         },
         {
             "conflicts": [
