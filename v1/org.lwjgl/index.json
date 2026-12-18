@@ -10,8 +10,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2015-12-17T14:02:37+00:00",
-            "sha256": "5252d8bbe700f58e085b01bbade955ce82d4354c72b9804fecc4ac01d23f99c9",
+            "releaseTime": "2015-05-22T11:15:28+00:00",
+            "sha256": "e4607f5bbee868539977036e87602c99cdba566718a99d9d9a0ec0109f9f68c3",
             "type": "release",
             "version": "2.9.4-nightly-20150209",
             "volatile": true
@@ -36,8 +36,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2014-08-15T18:00:26+00:00",
-            "sha256": "bc4d7b0e872b43fbdcce449a78e5181914985ab2181f8094d4175da06afb486f",
+            "releaseTime": "2014-07-23T13:15:42+00:00",
+            "sha256": "5007975762a5f29cca92179dd09bc65b2700ad0feeb75d7af49703d6508b67bc",
             "type": "release",
             "version": "2.9.1",
             "volatile": true
@@ -62,8 +62,8 @@
                 }
             ],
             "recommended": false,
-            "releaseTime": "2013-07-05T13:09:02+00:00",
-            "sha256": "fca5a70cbfb39a5e26bc328f5875181ffec5df05ef8794a4ea73d10c1812a63d",
+            "releaseTime": "2013-09-13T10:54:41+00:00",
+            "sha256": "2ffd264f843b4b43f940efa9b67afd863bf88bbaf1e53794585ab0390b455b18",
             "type": "release",
             "version": "2.9.0",
             "volatile": true

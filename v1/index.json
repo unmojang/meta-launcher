@@ -18,7 +18,7 @@
         },
         {
             "name": "authlib-injector",
-            "sha256": "351bcf596c93226105c0ea93470dcbc41512afaa761b98f1d958c3c72c1fe64f",
+            "sha256": "32b4e79691946af4ae4849f0da84b08706113b8795b5f8674afcca46da4155bf",
             "uid": "moe.yushi.authlibinjector"
         },
         {
@@ -33,12 +33,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "53e505d3b20be06b98ca717a0fba3f639a43b7c08586a6df2292b5e3529f3dd9",
+            "sha256": "34d15abd8ab6d711587cef8dd21828ba4c7cea48ebe538d81db7a11fcda0c9d7",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "c74bdb07e5bb1aa4dde7b2fccbbdff6bfa55870577430328c712a5a6ce63fd3e",
+            "sha256": "d0ea7d1ebd92d4a6b52ec85a307aabc9db299db4d288511dc5d81a59a66aef69",
             "uid": "net.minecraft"
         },
         {
@@ -48,22 +48,22 @@
         },
         {
             "name": "Forge",
-            "sha256": "6935036580201c8dc20f4b5bfef5a9bcc07f796e9d0773dca4515804959b1fe3",
+            "sha256": "343f18a8cd8265dd5d182d14b9a1d4819489444b3e916aec69f45a61268f6566",
             "uid": "net.minecraftforge"
         },
         {
             "name": "NeoForge",
-            "sha256": "2053a9c920082fed8c11461f2bcfcc15714fbef83ab31e978b742bf6c7f0415a",
+            "sha256": "e8ccbcdec2ed2c894918fa05de9c33bd42e15214f4a27ddc35c58667a2160b37",
             "uid": "net.neoforged"
         },
         {
             "name": "LWJGL 2",
-            "sha256": "0b1fc94af713ceb4864942512e6550ab45aaeb9def78a58de0fdeade3d1f1dd9",
+            "sha256": "331ad14af8d43ae5e494b8916f834e586a0f592d7b2936a0fac8185593365ff4",
             "uid": "org.lwjgl"
         },
         {
             "name": "LWJGL 3",
-            "sha256": "c63561cf68f019a8189ad89b56939cd83a7838cb1120f54d1c7544abe3ff7eb2",
+            "sha256": "5b2eeecb85c9c006e4d869c9c524b69f644f431cd28f7da454445941f120981e",
             "uid": "org.lwjgl3"
         },
         {
