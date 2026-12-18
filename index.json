@@ -18,7 +18,7 @@
         },
         {
             "name": "authlib-injector",
-            "sha256": "2c79dcadc2c5abb22dc57ace9af81eb3a8c9509157edfe56bc21b63a471e6206",
+            "sha256": "351bcf596c93226105c0ea93470dcbc41512afaa761b98f1d958c3c72c1fe64f",
             "uid": "moe.yushi.authlibinjector"
         },
         {
@@ -33,12 +33,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "ed4d66d29e31cb70a0e4ccbfb703b627471d8aab7cee1a61aa93ab73c17141eb",
+            "sha256": "53e505d3b20be06b98ca717a0fba3f639a43b7c08586a6df2292b5e3529f3dd9",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "e52d5d86793855adfffa1bcc6d32dcb5434c57681354ae5e2fca3375701af82a",
+            "sha256": "c74bdb07e5bb1aa4dde7b2fccbbdff6bfa55870577430328c712a5a6ce63fd3e",
             "uid": "net.minecraft"
         },
         {
@@ -48,7 +48,7 @@
         },
         {
             "name": "Forge",
-            "sha256": "343f18a8cd8265dd5d182d14b9a1d4819489444b3e916aec69f45a61268f6566",
+            "sha256": "b4ce24f6e408d4a246798e3f909e78a43d1184e51ca04ad848e5d954c0e8147e",
             "uid": "net.minecraftforge"
         },
         {
@@ -58,17 +58,17 @@
         },
         {
             "name": "LWJGL 2",
-            "sha256": "39f106b10ce457d4924545b3f340210c7e0a2884c2f85e2fe9dec1d8c3543d52",
+            "sha256": "0b1fc94af713ceb4864942512e6550ab45aaeb9def78a58de0fdeade3d1f1dd9",
             "uid": "org.lwjgl"
         },
         {
             "name": "LWJGL 3",
-            "sha256": "fc280140471576d652e6523864204edde5ce0fee6db9454077e5ad442d365f60",
+            "sha256": "c63561cf68f019a8189ad89b56939cd83a7838cb1120f54d1c7544abe3ff7eb2",
             "uid": "org.lwjgl3"
         },
         {
             "name": "Quilt Loader",
-            "sha256": "da7836d3133120c078987c5503213fe5379a9a68c5ed96b329f4ec9414621560",
+            "sha256": "0d527de06cbcbdced442b06e93d096b3100c25ce3515456524de1a54fa80d55a",
             "uid": "org.quiltmc.quilt-loader"
         },
         {
